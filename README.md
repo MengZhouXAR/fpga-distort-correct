@@ -4,6 +4,10 @@
 
 系统接收 1920 × 1080 HDMI 视频，用同一次逆向映射完成镜头畸变矫正与旋转或水平透视变换。四路渲染单元共用标定网格，通过 DDR3 帧缓存和双线性插值生成输出。Windows 上位机负责发送参数、采集画面和测量棋盘格几何误差。
 
+**[下载比赛演示视频](https://github.com/MengZhouXAR/fpga-distort-correct/releases/download/competition-demo-2026/fpga-demo-v9.mp4)**　·　[视频发布页与 SHA-256](https://github.com/MengZhouXAR/fpga-distort-correct/releases/tag/competition-demo-2026)
+
+视频 9 原片，1920 × 1080，60 fps，约 3 分钟，MP4 格式（260.1 MiB）。
+
 [设计报告与公式](docs/design-report.md) · [串口协议](software/pc_evaluator/FPGA串口控制说明.md) · [历史构建记录](docs/build-record.json) · [实机结果图](docs/images/results.png)
 
 ![硬件链路与上位机分工](docs/images/architecture.png)
@@ -75,4 +79,4 @@ python check_project.py
 
 ## 资料范围
 
-本仓库保留主版本。历史工程、成品程序、剪辑缓存、原始录像及含个人信息的部分实拍素材留在原工作区。第三方工具和厂商 IP 由使用者按各自许可取得。
+本仓库保留主版本。比赛演示原片存放在本仓库的 Releases 中。Windows 成品、历史工程和原始报告另行归档。第三方工具和厂商 IP 由使用者按各自许可取得。
