@@ -1,0 +1,6 @@
+numpy==2.2.6
+opencv-python==4.11.0.86
+Pillow==11.3.0
+cupy-cuda11x==13.6.0
+fastrlock==0.8.3
+pyserial==3.5

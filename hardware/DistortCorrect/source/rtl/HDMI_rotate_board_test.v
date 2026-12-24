@@ -1,0 +1,3 @@
+`define ROTATE_BOARD_TEST
+`include "HDMI_IN_DDR3_HDMI_OUT_top.v"
+`undef ROTATE_BOARD_TEST

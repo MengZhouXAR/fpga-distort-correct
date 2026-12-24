@@ -1,0 +1,42 @@
+{
+  "sealed_at": "2026-10-29T22:54:58.076404",
+  "timing_summary": "All declared constraints met",
+  "slow_setup_wns_ns": 0.669,
+  "fast_hold_wns_ns": 0.1,
+  "denoise_latency_clocks": 2207,
+  "tone_latency_clocks": 4,
+  "input_pixel_clock_mhz": 148.5,
+  "routed_resources": {
+    "LUT": 25293,
+    "FF": 25207,
+    "DRM": 113,
+    "APM": 93
+  },
+  "limitations": [
+    "Image/FPS results are simulation, not board measurements. Validate on the actual camera and FPGA.",
+    "Existing external HDMI I/O delay constraints are incomplete. Closure refers to declared constraints.",
+    "Overexposed source values already clipped to white cannot be reconstructed.",
+    "Video reference is a left-monitor screen recapture, geometrically cropped only.",
+    "Dark image integration uses a reproducible synthetic noisy chart; screenshot denoise test uses an already enhanced capture.",
+    "Global adaptation balances mean and highlight occupancy; it does not independently expose spatial regions.",
+    "Denoise expects 1080p timing with 2200 total input pixel clocks per line."
+  ],
+  "tests": [
+    {
+      "test": "lowlight_fps_normal",
+      "log": "verification/lowlight_fps_normal.log",
+      "sha256": "32ad4579c7772824a300e884a763a68ebd3cd1659256bbe35308e92b0498a351",
+      "simulated_fps": 60.0,
+      "target_fps": 60
+    },
+    {
+      "test": "lowlight_fps_rotate45",
+      "log": "verification/lowlight_fps_rotate45.log",
+      "sha256": "0b0e4560b635b5b99d587761a2b9264c4064cac3047a9e49fba82fe6a3be29b7",
+      "simulated_fps": 54.546,
+      "target_fps": 50
+    }
+  ],
+  "generate_bitstream/HDMI_IN_DDR3_HDMI_OUT_top.sbit": "2cd26759d35d503ab86f0d3df42a59ca87ed266974d172150e2bd19d15647e32",
+  "place_route/HDMI_IN_DDR3_HDMI_OUT_top.rtr": "2c586589620739b5b7986c0715a715c7201c55f06c182ebadeaba78149fe4c57"
+}
